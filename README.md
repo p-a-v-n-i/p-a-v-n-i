@@ -1,16 +1,32 @@
-## Hi there 👋
+# About me
 
-<!--
-**p-a-v-n-i/p-a-v-n-i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Pavni 👋</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+B.Tech IT Student • Learning DSA • Building Projects
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Tech Stack
+
+- **Languages:** C, C++, Java  
+- **Core Concepts:** DSA, OOPs, DBMS  
+- **Database:** MySQL, MySQL Workbench  
+- **Tools:** Git, GitHub, VS Code  
+
+---
+
+### Currently Exploring
+
+- Problem Solving & DSA  
+- Development Workflows  
+- Hackathons & Projects  
+- Open Source  
+
+---
+
+### Connect
+
+- GitHub: https://github.com/p-a-v-n-i
+- LinkedIn: https://www.linkedin.com/in/pavni-gupta-a95019333/
